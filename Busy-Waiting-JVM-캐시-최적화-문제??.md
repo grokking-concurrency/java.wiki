@@ -170,3 +170,18 @@ public class MissionA2 {
 <img width="734" alt="image" src="https://github.com/user-attachments/assets/1aa63237-ca14-4711-9eec-7b638337d35c" />
 
 이러니 잘 동작되었다...
+
+---
+
+<img width="617" alt="image" src="https://github.com/user-attachments/assets/626485a0-81f6-404b-b2cf-091fa49b35c1" />
+
+sleep의 유무에 따라 결과가 달라지기 때문에 위와 같이 질문함
+
+<img width="734" alt="image" src="https://github.com/user-attachments/assets/4310f63d-7237-4085-b47c-1da896ffbcc3" />
+<img width="734" alt="image" src="https://github.com/user-attachments/assets/8e046fc4-50a7-4e4b-b306-9fe66be09a3d" />
+
+<img width="617" alt="image" src="https://github.com/user-attachments/assets/39942673-eea3-469d-874a-fe642f380b9f" />
+
+<img width="734" alt="image" src="https://github.com/user-attachments/assets/b2698fd7-8327-4004-a42b-f44a5dd75724" />
+
+위의 방법으로 해결...
