@@ -185,5 +185,5 @@ sleep의 유무에 따라 결과가 달라지기 때문에 위와 같이 질문�
 <img width="734" alt="image" src="https://github.com/user-attachments/assets/b2698fd7-8327-4004-a42b-f44a5dd75724" />
 
 ---
-[참고한 글 : 자바의 동시성 이슈](https://highright96.tistory.com/104)
+### [참고한 글 : 자바의 동시성 이슈](https://highright96.tistory.com/104)
 
