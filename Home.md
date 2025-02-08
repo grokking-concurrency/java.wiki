@@ -1,2 +1,3 @@
 To do : Article 작성
-- [Busy Waiting JVM 캐시 최적화 문제](https://github.com/grokking-concurrency/java/wiki/Busy-Waiting-JVM-%EC%BA%90%EC%8B%9C-%EC%B5%9C%EC%A0%81%ED%99%94-%EB%AC%B8%EC%A0%9C%3F%3F)
+- [ ] [동시성 버그 : 가시성(Visibility) 문제](https://github.com/grokking-concurrency/java/wiki/Busy-Waiting-JVM-%EC%BA%90%EC%8B%9C-%EC%B5%9C%EC%A0%81%ED%99%94-%EB%AC%B8%EC%A0%9C%3F%3F)
+- [ ] CAS란?
