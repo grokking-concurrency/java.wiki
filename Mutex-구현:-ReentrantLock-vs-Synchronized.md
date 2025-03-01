@@ -1,3 +1,5 @@
+# Mutex 구현: ReentrantLock vs Synchronized 차이점
+
 ## 1. 개요
 
 자바에서 멀티스레드 환경의 공유 자원 접근을 제어하는 상호 배제(Mutual Exclusion, Mutex) 메커니즘은 크게 두 가지 방식으로 구현할 수 있다: `synchronized` 키워드와 `ReentrantLock` 클래스. 이 두 방식은 모두 동일한 기본 목적(임계 영역 보호)을 서비스하지만, 구현 방식과 제공하는 기능에 있어 중요한 차이점이 있다.
