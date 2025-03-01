@@ -1,3 +1,5 @@
+# Fork Join Framework와 CPU bounded vs I/O bounded 작업의 효율성 비교
+
 ## 1. Fork Join Framework의 개요
 
 Fork Join Framework는 Java 7에서 도입된 병렬 처리 프레임워크로, '분할 정복(divide and conquer)' 알고리즘을 효과적으로 구현할 수 있게 해준다. 이 프레임워크의 핵심 아이디어는 큰 작업을 작은 단위로 재귀적으로 분할(fork)하고, 각각의 결과를 합쳐(join) 최종 결과를 얻는 방식이다.
