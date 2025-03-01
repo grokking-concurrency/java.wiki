@@ -1,5 +1,3 @@
-# ReentrantLock에서의 IllegalMonitorStateException과 ReadWriteLock
-
 ## 1. IllegalMonitorStateException 이해하기
 
 `IllegalMonitorStateException`은 자바 동시성 프로그래밍에서 자주 만나게 되는 예외로, 주로 모니터(monitor) 상태가 잘못된 상황에서 발생한다. 이는 주로 락(lock)의 획득과 해제 과정에서 문제가 있을 때 발생한다.
